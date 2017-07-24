@@ -1,8 +1,19 @@
-## Usage example
+## Run the example dataset
+
+To get to know zUMIs, we are providing an example dataset of 1 million reads generated with the SCRB-seq protocol.
+After installation, you should be able to run zUMIs with the command listed below.
+
+If you do not have a STAR index yet, we are providing a dummy index of chromosome 22:
 
 ```
-bash zUMIs-master.sh -f barcoderead.fastq -r cdnaread.fastq -n test -g hg38_STAR5idx_noGTF/ -o ./ -a Homo_sapiens.GRCh38.84.gtf -p 8 -s 0 -d 100000 -c 1-6 -m 7-16 -l 50 -b 384 -x "--outFilterMismatchNoverLmax 0.2 --quantMode TranscriptomeSAM"
+wget https://syncandshare.lrz.de/dl/fi68BJJxLwmgMHqAaX71gtm9/reference.tar.bz2
+tar -xvjf reference.tar.bz2
+``` 
 
+Now run zUMIs:
+```
+p=`pwd`
+bash zUMIs-master.sh -f $p/ExampleData/barcoderead_HEK.1mio.fq.gz -r $p/ExampleData/cDNAread_HEK.1mio.fq.gz -c 1-6 -m 7-16 -l 50 -g $p/reference/hg38_chr22/ -a $p/reference/GRCh38.84.chr22.gtf -n chr22test -p 8 -o $p/ExampleData/
 ```
 
 ## Input keys
