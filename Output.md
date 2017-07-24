@@ -1,5 +1,3 @@
-## Output
-
 zUMIs' output is structured in three subdirectories:
 
 ```
