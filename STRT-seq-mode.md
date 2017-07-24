@@ -4,7 +4,7 @@ Please set the barcode and UMI base-ranges from 1 (eg. -m 1-6).
 
 One needs to carefully set the following keys in STRT-seq mode.
 
-### STRT-seq mode
+### STRT-seq mode parameters setting
 -	-c  <XC baserange>       : Base range for cell/sample barcode in -f Barcode read(e.g. 1-6).  Required.
                               For STRT-seq give this as 1-n where n is your first cell barcode(-f) length.
 -	-m  <XM baserange>       : Base range for UMI barcode in -f Barcode read(e.g. 7-16).  Required.
