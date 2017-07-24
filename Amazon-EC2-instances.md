@@ -3,7 +3,7 @@
 
 If you are a user of the Amazon Cloud (Amazon Web Services), we are providing a machine image (AMI) with a complete, functional zUMIs installation.
 
-You can start your EC2 instance with zUMIs in the US East (N. Virginia) location.
+You can start your EC2 instance with zUMIs in the **US East (N. Virginia)** location.
 If you need to use a different location, the AMI may be copied through the AWS console.
 
 In the **EC2 Dashboard**, click on **AMIs**.
