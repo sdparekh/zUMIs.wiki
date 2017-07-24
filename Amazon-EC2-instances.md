@@ -1,1 +1,29 @@
-We will provide a functional installation of zUMIs as an Amazon Machine Image (AMI) soon!
+![](https://d0.awsstatic.com/logos/aws/Powered-by-Amazon-Web-Services(!).png)
+
+
+If you are a user of the Amazon Cloud (Amazon Web Services), we are providing a machine image (AMI) with a complete, functional zUMIs installation.
+
+You can start your EC2 instance with zUMIs in the US East (N. Virginia) location.
+If you need to use a different location, the AMI may be copied through the AWS console.
+
+In the **EC2 Dashboard**, click on **AMIs**.
+Here, switch the search bar to **Public images** and find the zUMIs image by pasting 
+> **ami-ab4919d0** (AMI ID) 
+
+or 
+
+> **zUMIs-image** (image name).
+
+Klick the **Launch** button to start the instance. When selecting the instance type, remember STAR needs at least 30 Gb RAM for loading the genome index. 
+Follow the assistant to launch the instance and you are good to go!
+
+You can find the zUMIs installation in the following path of the EC2 instance:
+```
+/data/software/zUMIs/
+```
+
+The command to run the example dataset and its output are located in:
+```
+~/command.sh
+~/examplerun/
+```
