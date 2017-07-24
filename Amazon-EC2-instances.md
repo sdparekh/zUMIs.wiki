@@ -1,0 +1,1 @@
+We will provide a functional installation of zUMIs as an Amazon Machine Image (AMI) soon!
