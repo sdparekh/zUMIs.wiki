@@ -1,5 +1,3 @@
-## Downsampling in zUMIs
-
 zUMIs has powerful downsampling capabilites. Independent of downsampling mode, the full data is always exported aswell.
 
 - Adaptive downsampling: According to the recommendation of the Scater package (McCarthy et al., 2017) reads are downsampled to be within 3 times median absolute deviation. This is the default setting (eg. -d 0).
