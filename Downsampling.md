@@ -19,7 +19,7 @@ For example:
 AllCounts <- readRDS("zUMIs_output/expression/example.dgecounts.rds")
 
 downsamp <- unlist(x = AllCounts$exons$downsampled,recursive = F,use.names = T)
-lapply(names(downsamp),function(x) write.table(AllCounts[[x]],file=paste("zUMIs_output/expression/",x,".txt",sep=""),sep = "\t",row.names = T,col.names = T)))
+lapply(names(downsamp),function(x) write.table(downsamp[[x]],file=paste("zUMIs_output/expression/",x,".txt",sep=""),sep = "\t",row.names = T,col.names = T))
 
 ```
 
