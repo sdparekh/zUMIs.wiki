@@ -23,16 +23,24 @@ names(AllCounts)
 names(AllCounts$exons)
 [1] "readcounts"  "umicounts"   "downsampled"
 
-names(names(AllCounts$exons$downsampled)
+names(AllCounts$exons$downsampled)
 [1] "downsampled_7358"
 
 ```
 AllCounts is a list of lists with all the count tables. The parent list is three feature types (introns,exons and intron+exon) and each of them contain three subtypes with "readcounts" -- (without removing duplicates), "umicounts" -- (removed duplicates) and "downsampled" -- a list of all the downsampling sizes requested. Each of the downsampling list also contains "readcounts" & "umicounts".
 
 All the tables from any feature type can be saved as a count matrix using the code below.
-For example:
+For instance: 
+
+To save all the downsampled count tables,
 ```
+# Feature exons
 downsamp <- unlist(x = AllCounts$exons$downsampled,recursive = F,use.names = T)
-lapply(names(downsamp),function(x) write.table(AllCounts[[x]],file=paste("zUMIs_output/expression/",x,".txt",sep=""),sep = "\t",row.names = T,col.names = T)))
+lapply(names(downsamp),function(x) write.table(downsamp[[x]],file=paste("zUMIs_output/expression/",x,".txt",sep=""),sep = "\t",row.names = T,col.names = T))
+
+# Feature introns
+downsamp <- unlist(x = AllCounts$introns$downsampled,recursive = F,use.names = T)
+lapply(names(downsamp),function(x) write.table(downsamp[[x]],file=paste("zUMIs_output/expression/",x,".txt",sep=""),sep = "\t",row.names = T,col.names = T))
 
 ```
+Other count tables from full data are saved as a tab-delimited text files in "zUMIs_output/expression" directory.
