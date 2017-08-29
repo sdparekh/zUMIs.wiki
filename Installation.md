@@ -41,7 +41,7 @@ cranpackages <- c("dplyr","tidyr","parallel","reshape2","data.table","optparse",
 ipak(cranpackages, repository = "CRAN")
 
 # BIOCONDUCTOR packages
-biocpackages <- c("AnnotationDbi","Rsubread","GenomicRanges","GenomicFeatures","GenomicAlignments")
+biocpackages <- c("AnnotationDbi","GenomicRanges","GenomicFeatures","GenomicAlignments")
 ipak(biocpackages, repository = "Bioconductor")
 
 #zUMIs requires Rsubread 1.26.0
