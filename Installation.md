@@ -37,7 +37,7 @@ ipak <- function(pkg, repository = c("CRAN", "Bioconductor", "github")) {
 }
 
 #CRAN packages
-cranpackages <- c("dplyr","tidyr","parallel","reshape2","data.table","optparse","cowplot")
+cranpackages <- c("dplyr","tidyr","parallel","reshape2","data.table","optparse","cowplot","mclust")
 ipak(cranpackages, repository = "CRAN")
 
 # BIOCONDUCTOR packages
