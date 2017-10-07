@@ -12,7 +12,7 @@ For the -c flag, please use the combined barcode lengths (eg. -c 1-22).
 Accordingly, set the UMI base-ranges from 1 (eg. -m 1-6).
 
 Provide the following additional settings in InDrops:
-## InDrops mode ##
+### InDrops parameters ###
 	-Y  <InDrops>		 : Do you have InDrops data? yes/no Default: no.
 	-F  <gel-barcode2 fastq> : Provide the second half of gel barcode + UMI read <-F> here. Default: NA.
 	-L  <library barcode fastq> : Provide the library barcode read here. Default: NA
