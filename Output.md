@@ -7,10 +7,15 @@ zUMIs_output/stats
 ```
 
 - "filtered_fastq" contains the filtered, gzipped fastq files for cDNA and barcode reads.
-- "expression" contains .rds files of the generated reference annotation and expression tables.
+- "expression" contains .rds files
+   - generated reference annotation(*.annotationSAF.rds)
+   - list of count matrices as sparseMatrix (*.dgecounts.rds)
+   - intermediate tbl with the data in long format (*.tbl.rds)
 - "stats" contains plots and data files with descriptive statistics
-- a log file can be found in zUMIs_output/ with possible error messages
-- STAR output is stored in the parent directory defined by the user (-o)
+- STAR output files and feautreCounts per reads files are stored in the parent directory defined by the user (-o)
+- If the jobs were run using slurm, every step creates .err and .out files with the prefix of stage name.
+   e.g. map.???.err and map.???.out files contain error messages and standard output from mapping, respectively.
+
 ## Structure of the output dgecounts object in <sn>.dgecounts.rds 
 
 zUMIs produces dge output in .rds format that can be read in R with the following command.
@@ -27,20 +32,25 @@ names(AllCounts$exons$downsampled)
 [1] "downsampled_7358"
 
 ```
-AllCounts is a list of lists with all the count tables. The parent list is three feature types (introns,exons and intron+exon) and each of them contain three subtypes with "readcounts" -- (without removing duplicates), "umicounts" -- (removed duplicates) and "downsampled" -- a list of all the downsampling sizes requested. Each of the downsampling list also contains "readcounts" & "umicounts".
+AllCounts is a list of lists with all the count matrices as sparseMatrix. The parent list is three feature types (introns,exons and intron+exon) and each of them contain three subtypes with "readcounts" -- (without removing duplicates), "umicounts" -- (removed duplicates) and "downsampled" -- a list of all the downsampling sizes requested. Each of the downsampling list also contains "readcounts" & "umicounts".
 
-All the tables from any feature type can be saved as a count matrix using the code below.
-For instance: 
-
-To save all the downsampled count tables,
+The sparseMatrix can be converted into a conventional count table using "as.matrix" function in R and saved as a text file using the code below.
 ```
-# Feature exons
-downsamp <- unlist(x = AllCounts$exons$downsampled,recursive = F,use.names = T)
-lapply(names(downsamp),function(x) write.table(downsamp[[x]],file=paste("zUMIs_output/expression/",x,".txt",sep=""),sep = "\t",row.names = T,col.names = T))
+#Feature exons umicounts table
+dge <- as.matrix(AllCounts$exons$umicounts)
+write.table(dge,"exons.umicounts.txt",quote=F,sep="\t")
+```
+To convert all the count tables recursively and save them as text files. 
+```
+a <- lapply(AllCounts,function(x) {
+  tmp <- unlist(x)
+  lapply(tmp,as.matrix)
+  })
 
-# Feature introns
-downsamp <- unlist(x = AllCounts$introns$downsampled,recursive = F,use.names = T)
-lapply(names(downsamp),function(x) write.table(downsamp[[x]],file=paste("zUMIs_output/expression/",x,".txt",sep=""),sep = "\t",row.names = T,col.names = T))
+#To save each count table as a text file
+lapply(names(a),function(x) 
+  lapply(names(a[[x]]),function(xx) 
+    write.table(a[[x]][[xx]],file=paste(x,xx,"txt",sep = "."),quote = F,sep="\t")))
 
 ```
-Other count tables from full data are saved as a tab-delimited text files in "zUMIs_output/expression" directory.
+NOTE: It is highly recommended to retain sparseMatrix format for the downstream analysis, especially when you have >20,000 cells to save time and space.
