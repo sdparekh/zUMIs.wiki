@@ -57,6 +57,8 @@ bash $p/zUMIs-master.sh -f $p/ExampleData/barcoderead_HEK.1mio.fq.gz -r $p/Examp
 	-S  <isStats>		 : Do you want to produce summary stats? yes/no. Default: yes.
 	-e  <STAR-executable>	 : path to STAR executable in your system. Default: STAR
 	-t  <samtools-executable>: path to samtools executable in your system. Default: samtools
+	-P <pigz-executable>	 : path to pigz executable in your system. Default: pigz
+	-V <Rscript-executable>	 : path to Rscript executable in your system. Default: Rscript
 	-i  <zUMIs-dir>   	 : Directory containing zUMIs scripts.  Default: path to this script.
 	
 ## zUMIs from any stage ##
