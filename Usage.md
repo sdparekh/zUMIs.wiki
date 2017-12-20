@@ -27,7 +27,7 @@ bash $p/zUMIs-master.sh -f $p/ExampleData/barcoderead_HEK.1mio.fq.gz -r $p/Examp
 	-g  <genomedir>          : Directory of STAR genome directory.  Required.
 	-a  <GTF annotation>     : Path to GTF file. Required.
 	-c  <XC baserange>       : Base range for cell/sample barcode in -f Barcode read(e.g. 1-6).  Required.
-				   For STRT-seq/InDrops give this as 1-n where n is your first cell barcode(-f) length.
+				   For STRT-seq give this as 1-n where n is your first cell barcode(-f) length.
 				   For InDrops give this as 1-n where n is the total length of cell barcode(e.g. 1-22).
 	-m  <XM baserange>       : Base range for UMI barcode in -f Barcode read(e.g. 7-16).  Required.
 				   For STRT-seq/InDrops give this as 1-n where n is your UMI length.
