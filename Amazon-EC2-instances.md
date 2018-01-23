@@ -25,10 +25,10 @@ ssh -i "your-key.pem" ec2-user@ec2-your-instance.compute-1.amazonaws.com
 
 Once logged in, you can find the zUMIs installation in the following path of the EC2 instance:
 ```
-~/zUMIs/
+~/programs/zUMIs/
 ```
 
 The example dataset and its output are located in:
 ```
-~/ExampleData/
+~/data/example/
 ```
