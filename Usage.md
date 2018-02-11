@@ -3,10 +3,13 @@
 To get to know zUMIs, we are providing an example dataset of 1 million reads generated with the SCRB-seq protocol.
 After installation, you should be able to run zUMIs with the command listed below.
 
-If you do not have a STAR index yet, we are providing a dummy index of chromosome 22 build with STAR_2.5.3a:
+If you do not have a STAR index yet, we are providing a dummy index of chromosome 22 build with STAR_2.5.3a for download from Google Drive:
 
 ```
-wget https://syncandshare.lrz.de/dl/fi68BJJxLwmgMHqAaX71gtm9/reference.tar.bz2
+https://drive.google.com/open?id=10z385c-WD5VG5Hhv-dn1gdDT5o527AFE
+```
+Extract the files after downloading:
+```
 tar -xvjf reference.tar.bz2
 ``` 
 
