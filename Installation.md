@@ -41,11 +41,8 @@ cranpackages <- c("dplyr","tidyr","broom","stringdist","devtools","reshape2","da
 ipak(cranpackages, repository = "CRAN")
 
 # BIOCONDUCTOR packages
-biocpackages <- c("AnnotationDbi","GenomicRanges","GenomicFeatures","GenomicAlignments")
+biocpackages <- c("AnnotationDbi","GenomicRanges","GenomicFeatures","GenomicAlignments","Rsubread")
 ipak(biocpackages, repository = "Bioconductor")
-
-#zUMIs requires Rsubread 1.26.0
-install.packages("https://bioarchive.galaxyproject.org/Rsubread_1.26.0.tar.gz", repos = NULL, type = "source")
 
 # GITHUB packages
 githubpackages <- c("hadley/multidplyr")
