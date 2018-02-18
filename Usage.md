@@ -53,6 +53,9 @@ bash $p/zUMIs-master.sh -f $p/ExampleData/barcoderead_HEK.1mio.fq.gz -r $p/Examp
 				   Barcodes with less than <d> will not be reported. 0 means adaptive downsampling. Default: 0.
 	-x  <STARparams>	 : Additional STAR mapping parameters. Optional. e.g. "--outFilterMismatchNoverLmax 0.2 --quantMode TranscriptomeSAM".
 					This pipeline works based on one hit per read. Therefore, please do not report more multimapping hits. Default: "".
+	-H  <HammingDistance>    : Hamming distance collapsing of UMI sequences. Default: 0.
+	-B  <BarcodeBinning>     : Hamming distance binning of close cell barcode sequences. Default: 0.
+
 
 ## Program paths ##
 	-o  <outputdir>          : Where to write output bam. Default: working directory.
