@@ -55,6 +55,8 @@ bash $p/zUMIs-master.sh -f $p/ExampleData/barcoderead_HEK.1mio.fq.gz -r $p/Examp
 					This pipeline works based on one hit per read. Therefore, please do not report more multimapping hits. Default: "".
 	-H  <HammingDistance>    : Hamming distance collapsing of UMI sequences. Default: 0.
 	-B  <BarcodeBinning>     : Hamming distance binning of close cell barcode sequences. Default: 0.
+    -T  <PlateBC fastq>      : Fastq file for plate barcode read. Default: NA
+    -U  <PlateBC range>      : Barcode range for plate barcode read (e.g. 1-8). Default: NA
 
 
 ## Program paths ##
