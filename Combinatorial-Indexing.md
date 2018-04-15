@@ -24,7 +24,7 @@ The input arguments are defined as follows:
 - path to the pigz executable
 
 This example call will generate `read2.barcoderead.preprocess.fastq.gz` as output.
-Input that into zUMIs with `-f read2.barcoderead.preprocess.fastq.gz` and define the barcode ranges depending on the ranges selected in the preprocessing: eg. `-m 1-10 -c 11-35`
+Input that into zUMIs with `-f read2.barcoderead.preprocess.fastq.gz` and define the barcode ranges depending on the ranges selected in the preprocessing: eg. `-m 1-10 -c 11-34`
 
 
 ### sci-RNA-seq
