@@ -48,7 +48,7 @@ bash $p/zUMIs-master.sh -f $p/ExampleData/barcoderead_HEK.1mio.fq.gz -r $p/Examp
 				   defined barcodes as a text file with a list of barcodes without headers (e.g. ATGCCAAT). Default: Adaptive cell barcode selection
 				   We highly reccomend to provide expected number of barcodes for Drop-seq protocol.
 	-N  <nReadsperCell>	 : Keep the cell barcodes with atleast "-N <int>" number of reads. Default: 100
-				   Cells with less than "-N <int>" number of total reads are removed.
+				   Cells with less than "-N <int>" number of total reads are removed. Only considered in automatic cell barcode selection.
 	-d  <downsampling>	 : Number of reads to downsample to. This value can be a fixed number of reads (e.g. 10000) or a desired range (e.g. 10000-20000). 
 				   Barcodes with less than <d> will not be reported. 0 means adaptive downsampling. Default: 0.
 	-x  <STARparams>	 : Additional STAR mapping parameters. Optional. e.g. "--outFilterMismatchNoverLmax 0.2 --quantMode TranscriptomeSAM".
