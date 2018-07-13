@@ -9,7 +9,7 @@ The Reads correspond to:
 
 You need to swith on the InDrops mode with the -Y flag. (eg. "-Y yes")
 For the -c flag, please use the combined barcode lengths (eg. -c 1-22).
-Accordingly, set the UMI base-ranges from 1 (eg. -m 1-6).
+Next, set the UMI base-ranges to start after the cell barcode (eg. -m 23-28).
 
 Provide the following additional settings in InDrops:
 ### InDrops parameters ###
@@ -21,5 +21,5 @@ Provide the following additional settings in InDrops:
 Here is an InDrops example:
 
 ```
-bash zUMIs-master.sh -f barcode1read.R2.fastq -L librarybc.R3.fastq -F barcode2UMIread.R4.fastq -r cdnaread.R1.fastq -n test_InDrops -g hg38_STAR5idx_noGTF/  -a Homo_sapiens.GRCh38.84.gtf -p 8 -c 1-22 -m 1-6 -l 57 -q 17 -Q 17 -Y yes
+bash zUMIs-master.sh -f barcode1read.R2.fastq -L librarybc.R3.fastq -F barcode2UMIread.R4.fastq -r cdnaread.R1.fastq -n test_InDrops -g hg38_STAR5idx_noGTF/  -a Homo_sapiens.GRCh38.84.gtf -p 8 -c 1-22 -m 23-28 -l 57 -q 17 -Q 17 -Y yes
 ```
