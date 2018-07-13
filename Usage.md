@@ -33,7 +33,7 @@ bash $p/zUMIs-master.sh -f $p/ExampleData/barcoderead_HEK.1mio.fq.gz -r $p/Examp
 				   For STRT-seq give this as 1-n where n is your first cell barcode(-f) length.
 				   For InDrops give this as 1-n where n is the total length of cell barcode(e.g. 1-22).
 	-m  <XM baserange>       : Base range for UMI barcode in -f Barcode read(e.g. 7-16).  Required.
-				   For STRT-seq/InDrops give this as 1-n where n is your UMI length.
+				   For STRT-seq give this as 1-n where n is your UMI length. For InDrops, set UMI range to start after the cell barcode (eg. -m 23-28).
 	-l  <readlength>         : Read length of -r cDNA reads (e.g. 50).  Required.
 				   For STRT-seq give this as a total length of your umicdna read.
 
