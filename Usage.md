@@ -9,7 +9,7 @@ wget https://github.com/sdparekh/zUMIs/raw/zUMIs-version1/ExampleData/cDNAread_H
 If you do not have a STAR index yet, we are providing a dummy index of chromosome 22 build with STAR_2.5.3a for download from Google Drive:
 
 ```
-https://drive.google.com/open?id=10z385c-WD5VG5Hhv-dn1gdDT5o527AFE
+wget -c https://drive.google.com/open?id=10z385c-WD5VG5Hhv-dn1gdDT5o527AFE
 ```
 Extract the files after downloading:
 ```
@@ -39,27 +39,25 @@ zUMIs-master -y <myRun.yaml>
 ```
 
 Find possible arguments to this script here:
+```
+  USAGE: zUMIs-master.sh [options]
+	-h  Print the usage info.
 
+### Required parameters ##
 
->  USAGE: zUMIs-master.sh [options]
->	-h  Print the usage info.
->
->### Required parameters ##
->
->	-y  <YAML config file> : Path to the YAML config file. Required.
->
->### Program paths ##
->	-s  <STAR-executable>	 : path to STAR executable in your system. Default: STAR
+	-y  <YAML config file> : Path to the YAML config file. Required.
 
->	-t  <samtools-executable>: path to samtools executable in your system. Default: samtools
+### Program paths ##
+	-s  <STAR-executable>	 : path to STAR executable in your system. Default: STAR
 
- > 	-p <pigz-executable> 	 : path to pigz executable in your system. Default: pigz
+	-t  <samtools-executable>: path to samtools executable in your system. Default: samtools
 
- > 	-r <Rscript-executable>  : path to Rscript executable in your system. Default: Rscript
+  	-p <pigz-executable> 	 : path to pigz executable in your system. Default: pigz
 
->	-d  <zUMIs-dir>   	 : Directory containing zUMIs scripts.  Default: path to this script.
+  	-r <Rscript-executable>  : path to Rscript executable in your system. Default: Rscript
 
->
+	-d  <zUMIs-dir>   	 : Directory containing zUMIs scripts.  Default: path to this script.
+```
 
 
 ## Config-file generation using Rshiny
