@@ -50,10 +50,15 @@ Find possible arguments to this script here:
 >
 >### Program paths ##
 >	-s  <STAR-executable>	 : path to STAR executable in your system. Default: STAR
+
 >	-t  <samtools-executable>: path to samtools executable in your system. Default: samtools
+
  > 	-p <pigz-executable> 	 : path to pigz executable in your system. Default: pigz
+
  > 	-r <Rscript-executable>  : path to Rscript executable in your system. Default: Rscript
+
 >	-d  <zUMIs-dir>   	 : Directory containing zUMIs scripts.  Default: path to this script.
+
 >
 
 
