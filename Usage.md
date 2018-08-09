@@ -9,7 +9,7 @@ wget https://github.com/sdparekh/zUMIs/raw/zUMIs-version1/ExampleData/cDNAread_H
 If you do not have a STAR index yet, we are providing a dummy index of chromosome 22 build with STAR_2.5.3a for download from Google Drive:
 
 ```
-wget -c https://drive.google.com/open?id=10z385c-WD5VG5Hhv-dn1gdDT5o527AFE
+https://drive.google.com/open?id=10z385c-WD5VG5Hhv-dn1gdDT5o527AFE
 ```
 Extract the files after downloading:
 ```
