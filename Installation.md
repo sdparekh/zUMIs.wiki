@@ -20,7 +20,7 @@ Alternatively, you can [start your own Amazon cloud instance with a preinstalled
 To install R dependencies, please run the following:
 
 ```R
-install.packages("https://github.com/sdparekh/zUMIs/raw/zUMIs-dev/dependencies_source/data.table_1.11.5.tar.gz")
+install.packages("https://github.com/sdparekh/zUMIs/raw/master/dependencies_source/data.table_1.11.5.tar.gz")
 cran_pcks <- c("yaml","shiny","shinythemes","shinyBS","ggplot2","mclust","dplyr","cowplot","Matrix","BiocManager")
 install.packages(cran_pcks)
 bioc_pcks <- c("GenomicRanges","GenomicFeatures","GenomicAlignments","AnnotationDbi","Rsubread")
