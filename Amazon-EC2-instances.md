@@ -7,14 +7,14 @@ You can start your EC2 instance with zUMIs in the **US East (N. Virginia)** loca
 If you need to use a different location, the AMI may be copied through the AWS console.
 
 In the **AWS Console**, click on **AMIs**.
-Here, switch the search bar to **Public images** and find the zUMIs image by pasting 
-> ** ami-5c98fe23** (AMI ID) 
+Here, switch the search bar to **Public images** and find the zUMIs image by pasting
+> ** ami-7a987d04** (AMI ID)
 
-or 
+or
 
-> ** zUMIs_25052018** (image name).
+> ** zUMIs2.0-release** (image name).
 
-Klick the **Launch** button to start the instance. When selecting the instance type, remember STAR needs at least 30 Gb RAM for loading the genome index. 
+Klick the **Launch** button to start the instance. When selecting the instance type, remember STAR needs at least 30 Gb RAM for loading the genome index.
 Follow the assistant to launch the instance and you are good to go!
 
 To use the new instance, connect to it through ssh. You will get instructions from Amazon if you click on the **"Connect"** button in the EC2 Dashboard. It should look like this:
@@ -28,7 +28,13 @@ Once logged in, you can find the zUMIs installation in the following path of the
 ~/programs/zUMIs/
 ```
 
-The example dataset and its output are located in:
+The example dataset is found here:
 ```
-~/data/example/
+~/barcoderead_HEK.1mio.fq.gz
+~/cDNAread_HEK.1mio.fq.gz
+```
+
+The output of an example run is located in:
+```
+~/testrun/
 ```
