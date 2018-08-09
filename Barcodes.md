@@ -1,4 +1,4 @@
-zUMIs provides three main options for selecting relevant barcodes controlled by the `-b` switch:
+zUMIs provides three main options for selecting relevant barcodes:
 
 * automatic detection
 * number of barcodes with most reads
@@ -11,7 +11,7 @@ zUMIs infers which barcodes mark good cells from the observed sequences. To this
 ## Number of barcodes with most reads
 zUMIs will make a summary statistic over all observed barcode sequences and their frequency. The user-specified number of barcodes will be selected in descending order.
 
-e.g. `-b 1000`
+
 
 ## Barcode annotation
 If expected barcodes are known a priori, it is usually advisable to provide these.
@@ -28,11 +28,10 @@ For instance:
 >
 > CGCGTG
 
-Attention: If you have specified a 6-mer in the barcode range (eg. `-c 1-6`), this annotation should also contain 6-mer reference barcodes!
- 
-In case you are using an additional plate barcode in zUMIs, the expected barcodelist should contain the concatenated string of all possible expected plate+cell barcode combinations!
+Attention: If you have specified a 6-mer in the barcode range (eg. `1-6`), this annotation should also contain 6-mer reference barcodes!
 
-`[plateBC][cellBC]`
+In case you are using several barcode ranges in zUMIs, the expected barcodelist should contain the concatenated string of all possible expected barcode combinations!
+
 
 For instance, take the above cell barcodes that should all have the same plate barcode:
 > CGTACTAGGGGGCA
@@ -45,4 +44,4 @@ For instance, take the above cell barcodes that should all have the same plate b
 >
 > CGTACTAGCGCGTG
 
-Attention: Make sure the annotation always contains reference barcodes with correct length (sum of plate and cell barcode lengths)!
+Attention: Make sure the annotation always contains reference barcodes with correct length (sum of all specified barcode lengths)!
