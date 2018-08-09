@@ -58,7 +58,7 @@ Find possible arguments to this script here:
 
 ## Config-file generation using Rshiny
 
-In this section, you can see how to configure the Example dataset [using the Shiny app](https://chrzi.shinyapps.io/zUMIs-config/).
+To find out how you can configure the analyis [using the Shiny app](https://chrzi.shinyapps.io/zUMIs-config/), check out the detailed explanations of both [Mandatory parameters](https://github.com/sdparekh/zUMIs/wiki/Setting-Mandatory-parameters-using-Shiny) and [Optional parameters](https://github.com/sdparekh/zUMIs/wiki/Setting-Optional-parameters-using-Shiny).
 
 
 ## Preparing STAR index for mapping
