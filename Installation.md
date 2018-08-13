@@ -12,7 +12,7 @@ Alternatively, you can [start your own Amazon cloud instance with a preinstalled
 ### Dependencies
 #### General
 - [samtools >= 1.5 :wrench:](http://samtools.sourceforge.net/) [tested: 1.7]
-- [STAR >= 2.5.3a :star2:](https://github.com/alexdobin/STAR) [tested: 2.5.3a]
+- [STAR >= 2.5.4a :star2:](https://github.com/alexdobin/STAR) [tested: 2.5.4a]
 - [R >= 3.4 :computer:](https://www.r-project.org/) [tested: 3.4.4]
 - [pigz >= 2.3 :pig:](http://zlib.net/pigz/) [tested: 2.4]
 
