@@ -38,7 +38,8 @@ Once you have created your config file, the run is started by calling the zUMIs-
 zUMIs-master -y <myRun.yaml>
 ```
 
-Find possible arguments to this script here:
+Find all possible arguments to this script here:
+Note that the STAR, samtools, pigz and Rscript executables need to be passed as below, even though they may appear in the YAML file.
 ```
   USAGE: zUMIs-master.sh [options]
 	-h  Print the usage info.
