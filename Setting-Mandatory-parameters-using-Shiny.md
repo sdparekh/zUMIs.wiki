@@ -1,4 +1,4 @@
-Using the [Rshiny application](https://chrzi.shinyapps.io/zUMIs-config/) to configure zUMIs YAML files makes it really easy to set up your zUMIs runs.
+Using the [Rshiny application](http://shiny.bio.lmu.de:3838/zUMIs-config/) to configure zUMIs YAML files makes it really easy to set up your zUMIs runs.
 
 Here, we will walk through the mandatory parameters for each run.
 
