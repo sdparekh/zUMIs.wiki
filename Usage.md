@@ -29,7 +29,7 @@ Run it in your local RStudio...
 ```
 runApp('zUMIs/zUMIs-config_shiny.R')
 ```
-...or use the convenient [online version of the Shiny app](https://chrzi.shinyapps.io/zUMIs-config/).
+...or use the convenient [online version of the Shiny app](http://shiny.bio.lmu.de:3838/zUMIs-config/).
 
 Note that you will need to provide full paths to each file. Relative paths or use of ~ is discouraged.
 
@@ -59,7 +59,7 @@ Note that the STAR, samtools, pigz and Rscript executables need to be passed as 
 
 ## Config-file generation using Rshiny
 
-To find out how you can configure the analyis [using the Shiny app](https://chrzi.shinyapps.io/zUMIs-config/), check out the detailed explanations of both [Mandatory parameters](https://github.com/sdparekh/zUMIs/wiki/Setting-Mandatory-parameters-using-Shiny) and [Optional parameters](https://github.com/sdparekh/zUMIs/wiki/Setting-Optional-parameters-using-Shiny).
+To find out how you can configure the analyis [using the Shiny app](http://shiny.bio.lmu.de:3838/zUMIs-config/), check out the detailed explanations of both [Mandatory parameters](https://github.com/sdparekh/zUMIs/wiki/Setting-Mandatory-parameters-using-Shiny) and [Optional parameters](https://github.com/sdparekh/zUMIs/wiki/Setting-Optional-parameters-using-Shiny).
 
 
 ## Preparing STAR index for mapping
