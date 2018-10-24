@@ -30,6 +30,22 @@ sequence_files:
       - cDNA(1-50)
 ```
 
+Here is an example for SPLiT-seq
+
+```
+project: SplitSeq
+sequence_files:
+  file1:
+    name: R1.fastq.gz
+    base_definition:
+      - cDNA(1-50)
+  file2:
+    name: R2.fastq.gz
+    base_definition:
+      - UMI(1-10)
+      - BC(11-18,49-56,87-94) 
+```
+
 
 ### ddSEQ / SureCell 3'
 
