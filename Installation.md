@@ -12,6 +12,7 @@ Alternatively, you can [start your own Amazon cloud instance with a preinstalled
 ### Dependencies
 #### General
 - [samtools >= 1.5 :wrench:](http://samtools.sourceforge.net/) [tested: 1.7]
+Note: For non-UMI based methods, it is highly recommended to use samtools 1.7 and higher.
 - [STAR >= 2.5.4b :star2:](https://github.com/alexdobin/STAR) [RECOMMENDED: 2.5.4b]
 Note: Some users have reported that newer STAR versions (e.g. 2.6.0a) may produce problems when generating the reference index without GTF files.
 - [R >= 3.4 :computer:](https://www.r-project.org/) [tested: 3.4.4]
