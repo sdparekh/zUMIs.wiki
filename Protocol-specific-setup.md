@@ -1,5 +1,24 @@
 The new release of zUMIs2 has made feature extraction from sequencing files much more flexible. Because of this, we could remove the protocol-specific processing modes necessary for some more complicated sequencing setups.
 
+### 10x Genomics
+```
+project: tenX_v2
+sequence_files:
+  file1:
+    name: R1.BCUMI.fastq.gz
+    base_definition:
+      - UMI(17-26)
+      - BC(1-16)
+  file2:
+    name: R2.i7.fastq.gz
+    base_definition:
+      - BC(1-8)
+  file3:
+    name: R3.cDNA.fastq.gz
+    base_definition:
+      - cDNA(1-97)
+```
+
 ### Combinatorial Indexing
 
 zUMIs is also compatible with combinatorial indexing protocols, such as sci-RNA-seq (Cao et al., 2018) and SPLiT-seq (Rosenberg et al., 2018).
