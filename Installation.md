@@ -27,6 +27,7 @@ install.packages(cran_pcks)
 bioc_pcks <- c("GenomicRanges","GenomicFeatures","GenomicAlignments","AnnotationDbi","Rsubread")
 BiocManager::install(bioc_pcks)
 devtools::install_github("hadley/multidplyr")
+devtools::install_github('VPetukhov/ggrastr')
 
 ```
 
