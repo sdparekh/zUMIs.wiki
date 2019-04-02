@@ -39,7 +39,7 @@ zUMIs-master -y <myRun.yaml>
 ```
 
 Find all possible arguments to this script here:
-Note that the STAR, samtools, pigz and Rscript executables need to be passed as below, even though they may appear in the YAML file.
+Note that the STAR, samtools, pigz and Rscript executables used to be passed on the command line, but should now be defined in the YAML file.
 ```
   USAGE: zUMIs-master.sh [options]
 	-h  Print the usage info.
@@ -49,10 +49,6 @@ Note that the STAR, samtools, pigz and Rscript executables need to be passed as 
 	-y  <YAML config file> : Path to the YAML config file. Required.
 
 ### Program paths ##
-	-s  <STAR-executable>	 : path to STAR executable in your system. Default: STAR
-	-t  <samtools-executable>: path to samtools executable in your system. Default: samtools
-  	-p <pigz-executable> 	 : path to pigz executable in your system. Default: pigz
-  	-r <Rscript-executable>  : path to Rscript executable in your system. Default: Rscript
 	-d  <zUMIs-dir>   	 : Directory containing zUMIs scripts.  Default: path to this script.
 ```
 
