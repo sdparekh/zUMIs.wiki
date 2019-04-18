@@ -8,11 +8,11 @@ If you need to use a different location, the AMI may be copied through the AWS c
 
 In the **AWS Console**, click on **AMIs**.
 Here, switch the search bar to **Public images** and find the zUMIs image by pasting
-> ** ami-05c223683acf98e82** (AMI ID)
+> ** ami-0f949a9d22bd09289** (AMI ID)
 
 or
 
-> ** zUMIs2.0-release-hvm** (image name).
+> ** zUMIs2.4.0f-hvm** (image name).
 
 Klick the **Launch** button to start the instance. When selecting the instance type, remember STAR needs at least 30 Gb RAM for loading the genome index.
 Follow the assistant to launch the instance and you are good to go!
