@@ -65,3 +65,33 @@ write.table(dge,"exons.umicounts.txt",quote=F,sep="\t")
 ```
 
 NOTE: It is highly recommended to retain sparseMatrix format for the downstream analysis, especially when you have >20,000 cells to save time and space.
+
+
+### Loading zUMIs RDS output in Python
+
+To load zUMIs output as a pandas object, please find code below
+Thanks to [@adamgayoso](https://github.com/adamgayoso) for this!
+
+
+```
+import rpy2.robjects as robjects
+from rpy2.robjects import pandas2ri
+pandas2ri.activate()
+from rpy2.robjects.packages import STAP
+
+def zumis_output2pandas(filename):
+    mfunc = 'to_df <- function(dobj){return(as.data.frame(as.matrix(dobj)))}'
+    rsparse2pandas = STAP(mfunc, "to_df")
+
+    readRDS = robjects.r['readRDS']
+    zumis_data = readRDS(filename)
+    zd = dict(zip(zumis_data.names, list(zumis_data)))
+    for key in ['umicount', 'readcount']:
+        zd[key] = dict(zip(zd[key].names, list(zd[key])))
+        zd[key]['exon'] = dict(zip(zd[key]['exon'].names, list(zd[key]['exon'])))
+        zd[key]['exon']['all'] = rsparse2pandas.to_df(zd[key]['exon']['all']).transpose()
+        zd[key]['exon']['downsampling'] = dict(zip(zd[key]['exon']['downsampling'].names, list(zd[key]['exon']['downsampling'])))
+        for k in zd[key]['exon']['downsampling'].keys():
+            zd[key]['exon']['downsampling'][k] = rsparse2pandas.to_df(zd[key]['exon']['downsampling'][k]).transpose()
+    return zd
+```
