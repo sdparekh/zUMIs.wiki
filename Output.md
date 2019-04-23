@@ -22,7 +22,7 @@ will be found temporarily in zUMIs_output/.tmpMerge/
 # filtered, STAR mapped BAM file tagged by featureCounts with assignment to exonic regions
 <Project_name>.filtered.tagged.Aligned.out.bam.ex.featureCounts.bam
 
-# filtered, STAR mapped BAM file tagged by featureCounts with assignment to exonic regions
+# filtered, STAR mapped BAM file tagged by featureCounts with assignment to intronic regions
 <Project_name>.filtered.tagged.Aligned.out.bam.in.featureCounts.bam
 ```
 
