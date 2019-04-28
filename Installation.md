@@ -22,11 +22,10 @@ Note: Some users have reported that newer STAR versions (e.g. 2.6.0a) may produc
 To install R dependencies, please run the following:
 
 ```R
-cran_pcks <- c("yaml","shiny","shinythemes","shinyBS","ggplot2","mclust","dplyr","cowplot","Matrix","BiocManager","devtools","stringdist","data.table")
+cran_pcks <- c("yaml","shiny","shinythemes","shinyBS","ggplot2","mclust","dplyr","cowplot","Matrix","BiocManager","devtools","stringdist","data.table","parallel")
 install.packages(cran_pcks)
 bioc_pcks <- c("GenomicRanges","GenomicFeatures","GenomicAlignments","AnnotationDbi","Rsubread")
 BiocManager::install(bioc_pcks)
-devtools::install_github("hadley/multidplyr")
 devtools::install_github('VPetukhov/ggrastr')
 
 ```
