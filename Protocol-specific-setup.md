@@ -77,7 +77,7 @@ sequence_files:
   file1:
     name: BCUMIread_R1.fastq.gz
     base_definition:
-    - BC(1-6,21-26,41-46)
+    - BC(1-6,22-27,43-48)
     - UMI(50-57)
     correct_frameshift: TAGCCATCGCATTGC
   file2:
