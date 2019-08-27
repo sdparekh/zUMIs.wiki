@@ -1,6 +1,9 @@
 The new release of zUMIs2 has made feature extraction from sequencing files much more flexible. Because of this, we could remove the protocol-specific processing modes necessary for some more complicated sequencing setups.
 
 ### 10x Genomics
+
+zUMIs is compatible with 10x Genomics v1, v2, v3 and v3.1 NextGem!
+
 ```
 project: tenX_v2
 sequence_files:
@@ -10,14 +13,13 @@ sequence_files:
       - UMI(17-26)
       - BC(1-16)
   file2:
-    name: R2.i7.fastq.gz
-    base_definition:
-      - BC(1-8)
-  file3:
-    name: R3.cDNA.fastq.gz
+    name: R2.cDNA.fastq.gz
     base_definition:
       - cDNA(1-97)
 ```
+Note on the i7 barcode read in 10x samples. 10x Genomics is a special case as each individual library gets indexed with a mix of 4 primers. zUMIs is not aware of this yet currently, and hence each cells can get wrongly divided into 4 cell barcodes in the analysis. Hence, please run each single 10x sample separately to avoid problems here.
+When analysing a single 10x sample per zUMIs call, leaving out the i7 file does not have any drawbacks.
+We will be adding multi-sample 10x analysis support soon.
 
 ### Combinatorial Indexing
 
