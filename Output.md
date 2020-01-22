@@ -25,10 +25,10 @@ and after merging in <Project_name>.filtered.tagged.unmapped.bam
 ```
 BC --- Barcode sequence
 BX --- Raw barcode sequence (if hamming distance error correction is used)
-BQ --- Barcode sequence quality scores
+QB --- Barcode sequence quality scores
 UB --- UMI sequence
 UX --- Raw UMI sequence (if hamming distance collapse is used)
-UQ --- UMI sequence quality scores
+QU --- UMI sequence quality scores
 ES --- featureCounts status for exon assignment
 EN --- Number of overlapping exons
 GE --- GeneID for exon assignment
