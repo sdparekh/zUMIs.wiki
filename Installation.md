@@ -31,7 +31,7 @@ devtools::install_github('VPetukhov/ggrastr')
 ```
 
 #### Optional
-For faster demultiplexing of per-cell bam files, please have a valid installation of python3.x and the pysam module.
+For faster demultiplexing of per-cell bam files, please have a valid installation of python3.x and the pysam (>=0.15) module.
 
 #### R packages
 For bioconductor version numbers, please check the sessionInfo() output of a validated zUMIs installation below:
