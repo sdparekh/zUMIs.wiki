@@ -17,9 +17,39 @@ sequence_files:
     base_definition:
       - cDNA(1-97)
 ```
-Note on the i7 barcode read in 10x samples. 10x Genomics is a special case as each individual library gets indexed with a mix of 4 primers. zUMIs is not aware of this yet currently, and hence each cells can get wrongly divided into 4 cell barcodes in the analysis. Hence, please run each single 10x sample separately to avoid problems here.
-When analysing a single 10x sample per zUMIs call, leaving out the i7 file does not have any drawbacks.
-We will be adding multi-sample 10x analysis support soon.
+Note on the i7 barcode read in 10x samples. 10x Genomics is a special case as each individual library gets indexed with a mix of 4 primers. To avoid that each cell can get wrongly divided into 4 cell barcodes in the analysis, you need to use zUMIs [barcode sharing feature](https://github.com/sdparekh/zUMIs/wiki/Barcodes#barcode-sharing-feature).
+When analysing a multi-sample 10x zUMIs call including the i7 file, add a barcode sharing annotation file.
+
+Example:
+```
+project: tenX_v3_multisample
+sequence_files:
+  file1:
+    name: R1.BCUMI.fastq.gz
+    base_definition:
+      - BC(1-16)
+      - UMI(17-28)
+  file2:
+    name: Index.fastq.gz
+    base_definition:
+      - BC(1-8)
+  file3:
+    name: R2.cDNA.fastq.gz
+    base_definition:
+      - cDNA(1-97)
+
+barcodes:
+  barcode_sharing: shared_i7_bcs.txt
+```
+Format of `shared_i7_bcs.txt`:
+Begin with a header line defining the barcode range to look at. Here bases 17-24 is correct (i7 is appended to RT barcode within zUMIs).
+Each line corresponds to all 4 barcodes that belong together in one sample, tab delimited.
+```
+#17-24
+GGTTTACT	CTAAACGG	TCGGCGTC	AACCGTAA
+TTTCATGA	ACGTCCCT	CGCATGTG	GAAGGAAC
+CAGTACTG	AGTAGTCT	GCAGTAGA	TTCCCGAC
+```
 
 ### Combinatorial Indexing
 
@@ -67,6 +97,7 @@ sequence_files:
       - BC(11-18,49-56,87-94) 
 ```
 
+If you use oligo-dT and hexamer priming with distinct barcodes on the same cells, you may find zUMIs [barcode sharing feature](https://github.com/sdparekh/zUMIs/wiki/Barcodes#barcode-sharing-feature) useful to combine the counts of each cell.
 
 ### ddSEQ / SureCell 3'
 
