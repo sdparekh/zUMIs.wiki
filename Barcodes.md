@@ -45,3 +45,33 @@ For instance, take the above cell barcodes that should all have the same plate b
 > CGTACTAGCGCGTG
 
 Attention: Make sure the annotation always contains reference barcodes with correct length (sum of all specified barcode lengths)!
+
+## Intersection of automatic + barcode whitelist
+In this mode, zUMIs will use it's automatic BC detection as described above and make sure that each BC is part of the given BC whitelist.
+In case your reference BC whitelist barcodes are shorter than the barcode extracted from the sequence reads, zUMIs will still try to match them up by a grep command. Note this may become slow if you have many cells & whitelisted barcodes.
+
+Example: You are using 10xGenomics data with 16bp RT-barcode + 8bp i7 index (-> zUMIs internal BC will be 24 bp) but only give 16bp RT barcodes in the whitelist. The matching up will still work in this case.
+
+## Barcode Sharing Feature
+For some scRNA-seq protocols, the same cell may be observed with several barcode sequences.
+Examples are:
+- SPLiT-seq: Round 1 RT barcode for the same cell differs if using oligo-dT and random hexamer priming together.
+- 10xGenomics: i7 library barcode is actually a mix of 4 primers with distinct sequences to improve sequencer quality.
+
+zUMIs can combine the reads belonging together when the users provides an annotation file in the following format in the `barcode_sharing: ` field of the YAML config file:
+1. Hashed out header line defining which portion of the full zUMIs barcode to match up (eg. `#17-26`if bases 17-26 have the barcode portion of interest)
+2. Tab separated barcodes that belong together. Each line should contain all the barcodes that belong together in a file, with as many columns as necessary.
+eg:
+> GGTTTACT	CTAAACGG	TCGGCGTC	AACCGTAA
+>
+> TTTCATGA	ACGTCCCT	CGCATGTG	GAAGGAAC 
+>
+> ...
+
+or
+
+> AACGTGAT	GATAGACA
+>
+> CGCTGATC	GTCGTAGA
+>
+> ...
