@@ -22,7 +22,7 @@ Note: Some users have reported that some STAR versions (e.g. 2.6.0a) may produce
 To install R dependencies, please run the following:
 
 ```R
-cran_pcks <- c("inflection","yaml","shiny","shinythemes","shinyBS","ggplot2","mclust","dplyr","cowplot","Matrix","BiocManager","devtools","stringdist","data.table","stringr","rlist","extraDistr")
+cran_pcks <- c("inflection","yaml","shiny","shinythemes","shinyBS","ggplot2","mclust","dplyr","cowplot","Matrix","BiocManager","devtools","stringdist","data.table","stringr","extraDistr")
 install.packages(cran_pcks)
 bioc_pcks <- c("GenomicRanges","GenomicFeatures","GenomicAlignments","AnnotationDbi","plyranges")
 BiocManager::install(bioc_pcks)
