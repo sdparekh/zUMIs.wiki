@@ -12,9 +12,13 @@ optionally, you can also set a custom path to the pigz dependency and a number o
 
 The output files will be generated in the same folder:
 > reads_for_zUMIs.R1.fastq.gz --- concatenated read 1 file
+>
 > reads_for_zUMIs.R2.fastq.gz --- concatenated read 2 file (if paired-end was detected) 
+>
 > reads_for_zUMIs.index.fastq.gz --- generated barcode reads to be used in zUMIs
+>
 > reads_for_zUMIs.samples.txt --- text file containing the sample to barcode mapping
+>
 > reads_for_zUMIs.expected_barcodes.txt --- barcode text list for use in zUMIs YAML
 
 All "barcodes" will be a randomly generated strings of length 8, so in your YAML set up the index fastq file with `BC(1-8)`.
