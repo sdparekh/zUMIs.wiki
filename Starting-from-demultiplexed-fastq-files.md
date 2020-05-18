@@ -21,4 +21,4 @@ The output files will be generated in the same folder:
 >
 > reads_for_zUMIs.expected_barcodes.txt --- barcode text list for use in zUMIs YAML
 
-All "barcodes" will be a randomly generated strings of length 8, so in your YAML set up the index fastq file with `BC(1-8)`.
+All "barcodes" will be a randomly generated strings of length 8, so in your YAML set up the index fastq file with `BC(1-8)`. Independently of whether the original data was indexed as single-index or dual-index, this script will  only create a single index fastq file. 
