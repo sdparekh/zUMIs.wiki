@@ -18,7 +18,7 @@ tar -xvjf reference.tar.bz2
 
 Now run zUMIs:
 ```
-bash <path-to-zUMIs>/zUMIs-master.sh -y <test>.yaml 
+bash <path-to-zUMIs>/zUMIs.sh -y <test>.yaml 
 ```
 
 ## Setup using the YAML config file
@@ -35,13 +35,13 @@ Note that you will need to provide full paths to each file. Relative paths or us
 
 Once you have created your config file, the run is started by calling the zUMIs-master script:
 ```
-zUMIs-master -y <myRun.yaml>
+zUMIs.sh -y <myRun.yaml>
 ```
 
 Find all possible arguments to this script here:
 Note that the STAR, samtools, pigz and Rscript executables used to be passed on the command line, but should now be defined in the YAML file.
 ```
-  USAGE: zUMIs-master.sh [options]
+  USAGE: zUMIs.sh [options]
 	-h  Print the usage info.
 
 ### Required parameters ##
@@ -75,7 +75,7 @@ STAR --runMode genomeGenerate --runThreadN 16 --genomeDir mm10_STAR5idx_noGTF --
 As default, zUMIs performs conventional or two-pass (can be set in YAML config file) mapping using STAR with the following parameters:
 
 ```
-STAR --genomeDir "STARidx" --runThreadN "p" --readFilesCommand zcat --sjdbGTFfile "gtf" --outFileNamePrefix "sample." --outSAMtype BAM Unsorted --outSAMmultNmax 1 --outFilterMultimapNmax 50 --outSAMunmapped Within --sjdbOverhang "readlength - 1" --twopassMode Basic --readFilesIn "cdnaread.filtered.fastq.gz"
+STAR --genomeDir "STARidx" --runThreadN "p" --readFilesCommand samtools view --sjdbGTFfile "gtf" --outFileNamePrefix "sample." --outSAMtype BAM Unsorted --outSAMmultNmax 1 --outFilterMultimapNmax 50 --outSAMunmapped Within --quantMode TranscriptomeSAM --sjdbOverhang "readlength - 1" --twopassMode Basic --readFilesIn 
 ```
 
 Note that the read length is automatically detected by zUMIs.
