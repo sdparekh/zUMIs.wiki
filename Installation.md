@@ -7,7 +7,7 @@ zUMIs is a command line tool written in perl, shell and R. zUMIs can be installe
 git clone https://github.com/sdparekh/zUMIs.git
 ```
 
-Alternatively, you can [start your own Amazon cloud instance with a preinstalled copy of zUMIs!](https://github.com/sdparekh/zUMIs/wiki/Amazon-EC2-instances)
+Alternatively, you can [start your own Amazon cloud instance with zUMIs](https://github.com/sdparekh/zUMIs/wiki/Amazon-EC2-instances)or use a [Docker containing zUMIs](https://hub.docker.com/r/chrzie/zumis2)!
 
 ### Dependencies
 #### General
