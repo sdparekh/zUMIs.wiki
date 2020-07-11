@@ -6,14 +6,14 @@ wget https://github.com/sdparekh/zUMIs/raw/zUMIs-version1/ExampleData/barcoderea
 wget https://github.com/sdparekh/zUMIs/raw/zUMIs-version1/ExampleData/cDNAread_HEK.1mio.fq.gz
 ```
 
-If you do not have a STAR index yet, we are providing a dummy index of chromosome 22 build with STAR_2.5.3a for download from Google Drive:
+If you do not have a STAR index yet, we are providing a dummy index of chromosome 22 build with STAR-2.7.3a for download from Google Drive:
 
 ```
-wget -c https://drive.google.com/open?id=10z385c-WD5VG5Hhv-dn1gdDT5o527AFE
+https://drive.google.com/file/d/1PcaU3uaiaYYivOCLgn0VCmU0gMeyc9_M/view?usp=sharing
 ```
 Extract the files after downloading:
 ```
-tar -xvjf reference.tar.bz2
+tar -xvjf chr22_reference.tar.bz2
 ```
 
 Now run zUMIs:
