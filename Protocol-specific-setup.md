@@ -1,5 +1,36 @@
 The new release of zUMIs2 has made feature extraction from sequencing files much more flexible. Because of this, we could remove the protocol-specific processing modes necessary for some more complicated sequencing setups.
 
+
+### Smart-seq3
+
+To process Smart-seq3 data, we need to instruct the pipeline to parse the UMI-containing and internal reads correctly. Please check Hagemann-Jensen et al., 2020 for more background information.
+Below is an example for paired-end, dual-indexed data:
+
+
+```
+project: Smartseq3
+sequence_files:
+  file1:
+    name: /smartseq3/fastq/Undetermined_S0_R1_001.fastq.gz
+    base_definition:
+      - cDNA(23-150)
+      - UMI(12-19)
+    find_pattern: ATTGCGCAATG
+  file2:
+    name: /smartseq3/fastq/Undetermined_S0_R2_001.fastq.gz
+    base_definition:
+      - cDNA(1-150)
+  file3:
+    name: /smartseq3/fastq/Undetermined_S0_I1_001.fastq.gz
+    base_definition:
+      - BC(1-8)
+  file4:
+    name: /smartseq3/fastq/Undetermined_S0_I2_001.fastq.gz
+    base_definition:
+      - BC(1-8)
+```
+
+
 ### 10x Genomics
 
 zUMIs is compatible with 10x Genomics v1, v2, v3 and v3.1 NextGem!
