@@ -222,3 +222,24 @@ sequence_files:
     base_definition:
       - BC(1-8)
 ```
+
+### BD Rhapsody WTA 3'
+
+
+```
+project: Rhapsody
+sequence_files:
+  file1:
+    name: R1.fastq.gz
+    base_definition:
+      - BC(1-9,22-30,44-52)
+      - UMI(53-60)
+  file2:
+    name: R2.fastq.gz
+    base_definition:
+      - cDNA(1-100)
+  file3:
+    name: I1.fastq.gz
+    base_definition:
+      - BC(1-8)
+```
