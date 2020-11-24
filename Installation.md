@@ -1,6 +1,6 @@
 ### Install zUMIs
 
-**Note: zUMIs is only tested on typical Linux systems (eg Ubuntu, CentOS) and may not work on Windows (Linux subsystem) or MacOS. **
+**Note: zUMIs is only tested on typical Linux systems (eg Ubuntu, CentOS) and may not work on Windows (Linux subsystem) or MacOS.**
 
 zUMIs is a command line tool written in perl, shell and R. zUMIs can be installed by installing the dependencies and cloning the repository as given below.
 
